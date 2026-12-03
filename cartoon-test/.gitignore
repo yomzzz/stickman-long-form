@@ -1,0 +1,7 @@
+node_modules/
+tmp/
+bundle/
+out/
+public/
+audio/*.wav
+audio/*.mp3
